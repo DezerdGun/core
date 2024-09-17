@@ -53,6 +53,7 @@
                     ['label' => 'Usefull', 'url' => ['usefull/index'], 'iconStyle' => 'fas fa-power-off'],
                     ['label' => 'BankServices', 'url' => ['bank-services/index'], 'iconStyle' => 'fas fa-power-off'],
                     ['label' => 'LinkProvider', 'url' => ['link-provider/index'], 'iconStyle' => 'fas fa-power-off'],
+                    ['label' => 'user-change-password', 'url' => ['user-change-password/index'], 'iconStyle' => 'user'],
                     ['label' => 'CardProductsReissueBlock', 'url' => ['card-products-reissue-block/index'], 'iconStyle' => 'fas fa-power-off'],
                     ['label' => 'CardDelivery', 'url' => ['card-delivery/index'], 'iconStyle' => 'far'],
                     ['label' => 'Survey', 'url' => ['survey/index'], 'iconStyle' => 'far'],
