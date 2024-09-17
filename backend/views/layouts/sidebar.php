@@ -58,6 +58,7 @@
                     ['label' => 'Survey', 'url' => ['survey/index'], 'iconStyle' => 'far'],
                     ['label' => 'SurveyOptions', 'url' => ['survey-options/index'], 'iconStyle' => 'far'],
                     ['label' => 'SurveyQuestions', 'url' => ['survey-questions/index'], 'iconStyle' => 'far'],
+                    ['label' => 'TietoActionCodes', 'url' => ['tieto-action-codes/index'], 'iconStyle' => 'fa fa-history'],
                 ],
             ]);
             // https://www.w3schools.com/icons/fontawesome5_icons_users_people.asp
