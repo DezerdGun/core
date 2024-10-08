@@ -7,7 +7,7 @@ use yii\widgets\ActiveForm;
 /* @var $model common\models\EmojiText */
 /* @var $form yii\widgets\ActiveForm */
 
-echo "<pre>"; print_r($detectedEmojis); exit();
+
 ?>
 
 <div class="emoji-text-form">

@@ -71,7 +71,7 @@ class EmojiTextController extends Controller
     $model = new EmojiText();
 
     if ($model->load(Yii::$app->request->post())) {
-      $model->detected_emojis = json_encode(Yii::$app->emojiDetector->detectAll($model->text));
+
       if ($model->save()) {
         return $this->redirect(['view', 'id' => $model->id]);
       }
@@ -92,30 +92,17 @@ class EmojiTextController extends Controller
     $model = $this->findModel($id);
 
     if ($model->load(Yii::$app->request->post())) {
-      // Detect emojis in the text input
-      $detectedEmojis = Yii::$app->emojiDetector->detectAll($model->text);
-      // Convert detected emojis to JSON format
-      $model->detected_emojis = json_encode($detectedEmojis);
 
-      // Attempt to save the model
       if ($model->save()) {
-        // Redirect to the view page on success
+
         return $this->redirect(['view', 'id' => $model->id]);
       } else {
-        // Optional: Handle validation errors here
         Yii::$app->session->setFlash('error', 'Error while saving the model.');
       }
     }
 
-    // Detect emojis in the current model text for display
-    echo '<pre>'; print_r( Yii::$app->emojiDetector); exit();
-    $detectedEmojis = Yii::$app->emojiDetector->detect($model->text);
-    echo "<pre>"; print_r($detectedEmojis); echo "</pre>"; exit();
-
-    // Render the update view with the model and detected emojis
     return $this->render('update', [
       'model' => $model,
-      'detectedEmojis' => $detectedEmojis,
     ]);
   }
 
