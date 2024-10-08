@@ -18,6 +18,9 @@ return [
         'authManager' => [
             'class'=> 'yii\rbac\DbManager',
         ],
+      'emojiDetector' => [
+        'class' => 'p3k\emoji-detector\src\Emoji',
+      ],
         'request' => [
             'csrfParam' => '_csrf-backend',
         ],

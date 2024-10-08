@@ -40,7 +40,9 @@
         "kartik-v/yii2-editable": "@dev",
         "stripe/stripe-php": "^9.1",
         "ext-openssl": "*",
-        "bestyii/yii2-gii-rest": "*"
+        "bestyii/yii2-gii-rest": "*",
+        "aksafan/yii2-emoji-detection": "^1.3",
+        "p3k/emoji-detector": "^1.0"
     },
     "require-dev": {
         "yiisoft/yii2-debug": "~2.1.0",
