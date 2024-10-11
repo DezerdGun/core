@@ -18,7 +18,7 @@ class SearchFraudControls extends FraudControls
   {
     return [
       [['id', 'stop_code'], 'integer'],
-      [['route', 'alerts', 'status', 'stop_message', 'created_at', 'updated_at'], 'safe'],
+      [['route', 'alerts', 'status', 'stop_message', 'created_at', 'updated_at', 'white_list'], 'safe'],
       [['session_availability'], 'boolean'],
       [['score'], 'number'],
     ];
@@ -71,7 +71,8 @@ class SearchFraudControls extends FraudControls
     $query->andFilterWhere(['ilike', 'route', $this->route])
       ->andFilterWhere(['ilike', 'alerts', $this->alerts])
       ->andFilterWhere(['ilike', 'status', $this->status])
-      ->andFilterWhere(['ilike', 'stop_message', $this->stop_message]);
+      ->andFilterWhere(['ilike', 'stop_message', $this->stop_message])
+      ->andFilterWhere(['ilike', 'white_list', $this->white_list]);
 
     return $dataProvider;
   }

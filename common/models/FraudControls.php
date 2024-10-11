@@ -17,6 +17,7 @@ use Yii;
  * @property int|null $stop_code
  * @property string|null $created_at
  * @property string|null $updated_at
+ * @property string|null $white_list
  */
 class FraudControls extends \yii\db\ActiveRecord
 {
@@ -37,7 +38,7 @@ class FraudControls extends \yii\db\ActiveRecord
       [['route', 'session_availability', 'score', 'status'], 'required'],
       [['session_availability'], 'boolean'],
       [['score'], 'number'],
-      [['alerts'], 'string'],
+      [['alerts', 'white_list'], 'string'],
       [['stop_code'], 'default', 'value' => null],
       [['stop_code'], 'integer'],
       [['created_at', 'updated_at'], 'safe'],
@@ -62,6 +63,7 @@ class FraudControls extends \yii\db\ActiveRecord
       'stop_code' => 'Stop Code',
       'created_at' => 'Created At',
       'updated_at' => 'Updated At',
+      'white_list' => 'White List',
     ];
   }
 }
