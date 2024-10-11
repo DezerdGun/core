@@ -1,6 +1,5 @@
 <?php
 
-use common\models\FraudControls;
 use yii\helpers\Html;
 use yii\helpers\Url;
 use yii\grid\ActionColumn;
@@ -15,11 +14,11 @@ $this->params['breadcrumbs'][] = $this->title;
 ?>
 <div class="fraud-controls-index">
 
-  <h1><?= Html::encode($this->title) ?></h1>
+    <h1><?= Html::encode($this->title) ?></h1>
 
-  <p>
-    <?= Html::a('Create Fraud Controls', ['create'], ['class' => 'btn btn-success']) ?>
-  </p>
+    <p>
+      <?= Html::a('Create Fraud Controls', ['create'], ['class' => 'btn btn-success']) ?>
+    </p>
 
   <?php // echo $this->render('_search', ['model' => $searchModel]); ?>
 
@@ -39,9 +38,10 @@ $this->params['breadcrumbs'][] = $this->title;
       //'stop_code',
       //'created_at',
       //'updated_at',
+      'white_list:ntext',
       [
         'class' => ActionColumn::className(),
-        'urlCreator' => function ($action, FraudControls $model, $key, $index, $column) {
+        'urlCreator' => function ($action, \common\models\FraudControls $model, $key, $index, $column) {
           return Url::toRoute([$action, 'id' => $model->id]);
         }
       ],
