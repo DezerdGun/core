@@ -62,6 +62,7 @@
                     ['label' => 'TietoActionCodes', 'url' => ['tieto-action-codes/index'], 'iconStyle' => 'fa fa-history'],
                     ['label' => 'EmojisList', 'url' => ['emojis-list/index'], 'iconStyle' => 'fa fa-history'],
                     ['label' => 'FraudControls', 'url' => ['fraud-controls/index'], 'iconStyle' => 'fa fa-history'],
+                    ['label' => 'RateLimiter', 'url' => ['rate-limiter/index'], 'iconStyle' => 'fa fa-history'],
                 ],
             ]);
             // https://www.w3schools.com/icons/fontawesome5_icons_users_people.asp
