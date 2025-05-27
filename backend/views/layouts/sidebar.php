@@ -64,6 +64,7 @@
                     ['label' => 'FraudControls', 'url' => ['fraud-controls/index'], 'iconStyle' => 'fa fa-history'],
                     ['label' => 'RateLimiter', 'url' => ['rate-limiter/index'], 'iconStyle' => 'fa fa-history'],
                     ['label' => 'Подтверждено или показано', 'url' => ['user-applications-approved-or-confirmed/index'], 'iconStyle' => 'fa fa-history'],
+                    ['label' => 'Кредит кард запросы', 'url' => ['credit-card-requests/index'], 'iconStyle' => 'fa fa-history'],
                 ],
             ]);
             // https://www.w3schools.com/icons/fontawesome5_icons_users_people.asp
