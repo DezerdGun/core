@@ -80,7 +80,7 @@ use Yii;
  *     )
  * )
  */
-class Medium extends \TRS\RestResponse\templates\BaseTemplate
+class Medium extends \api\templates\BaseTemplate
 {
 
     protected function prepareResult()

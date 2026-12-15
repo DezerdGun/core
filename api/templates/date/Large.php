@@ -5,7 +5,7 @@ namespace api\templates\date;
 
 use common\models\Date;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

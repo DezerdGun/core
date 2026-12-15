@@ -4,7 +4,7 @@ namespace api\templates\load_container_reference_number;
 
 use common\models\LoadReferenceNumber;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

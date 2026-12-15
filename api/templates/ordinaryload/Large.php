@@ -4,7 +4,7 @@ namespace api\templates\ordinaryload;
 
 use api\templates\ordinaryneed\Small;
 use common\models\OrdinaryLoad;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 

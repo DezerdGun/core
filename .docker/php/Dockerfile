@@ -2,13 +2,6 @@ FROM php:7.4-fpm
 RUN apt-get update && echo "1"
 RUN apt-get install -y apt-utils libpq-dev unzip libzip-dev libpng-dev libfreetype6-dev git
 RUN apt-get install -y iproute2 iputils-ping
-RUN mkdir -p /root/.ssh
-WORKDIR /root/.ssh
-COPY id_rsa .
-COPY id_rsa.pub .
-COPY known_hosts .
-RUN chmod 300 id_rsa
-
 WORKDIR /tmp
 COPY composer-setup.php .
 RUN php composer-setup.php --install-dir=/usr/local/bin --filename=composer

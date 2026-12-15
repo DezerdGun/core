@@ -37,11 +37,6 @@ RUN pecl install xdebug-3.1.2
 RUN pecl install apcu_bc
 RUN docker-php-ext-enable memcached imagick xdebug
 COPY cicd/php-$APP_ENV.ini $PHP_INI_DIR/conf.d/tms2.ini
-RUN mkdir -p /root/.ssh
-COPY cicd/known_hosts /root/.ssh
-COPY cicd/id_ed25519 /root/.ssh
-COPY cicd/id_ed25519.pub /root/.ssh
-RUN chmod g-r,g-w,g-x,o-r,o-w,o-x /root/.ssh/id_ed25519
 RUN mkdir -p /var/www/app
 WORKDIR /var/www/app
 COPY . .

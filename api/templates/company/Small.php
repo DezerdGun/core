@@ -3,7 +3,7 @@
 namespace api\templates\company;
 
 use common\models\Company;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

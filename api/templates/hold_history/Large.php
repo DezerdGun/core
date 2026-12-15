@@ -3,7 +3,7 @@ namespace api\templates\hold_history;
 
 use common\models\Holds_history;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 /**
  *

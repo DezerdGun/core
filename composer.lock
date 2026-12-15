@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d608b49c00a3d5f7eb43448ddaa28c6a",
+    "content-hash": "36baf191e2a83e0d450a86d812561a18",
     "packages": [
         {
             "name": "almasaeed2010/adminlte",
@@ -5843,36 +5843,6 @@
                 "source": "https://github.com/TheRealStart/php-enums"
             },
             "time": "2016-08-23T21:34:51+00:00"
-        },
-        {
-            "name": "the-real-start/yii2-rest-response",
-            "version": "0.1.1",
-            "source": {
-                "type": "git",
-                "url": "ssh://git@git.therealstart.com:50210/sandbox/yii2-rest-response.git",
-                "reference": "2f091acc3a39c064279a831056e1d87e3c528448"
-            },
-            "require": {
-                "filsh/yii2-oauth2-server": "~2.0",
-                "yiisoft/yii2": ">=2.0.6"
-            },
-            "type": "package",
-            "autoload": {
-                "psr-4": {
-                    "TRS\\RestResponse\\": ""
-                }
-            },
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Alegz",
-                    "email": "alexander.aka.alegz@gmail.com"
-                }
-            ],
-            "description": "REST Response",
-            "time": "2016-05-23T10:51:20+00:00"
         },
         {
             "name": "vonage/client",

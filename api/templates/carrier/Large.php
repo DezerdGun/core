@@ -3,7 +3,7 @@
 namespace api\templates\carrier;
 
 use common\models\Carrier;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 use Yii;
 /**
  *

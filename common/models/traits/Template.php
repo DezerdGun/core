@@ -3,7 +3,7 @@
 namespace common\models\traits;
 
 use api\templates\DefaultTemplate;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 trait Template
 {

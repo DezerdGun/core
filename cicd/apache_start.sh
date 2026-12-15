@@ -1,5 +1,5 @@
-eval `ssh-agent -s`
-ssh-add ~/.ssh/id_ed25519
+#!/bin/bash
+
 composer install
 php init --env=Development --overwrite=No
 ./yii migrate --interactive=0 --migrationPath=@vendor/filsh/yii2-oauth2-server/src/migrations

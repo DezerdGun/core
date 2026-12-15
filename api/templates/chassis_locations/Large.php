@@ -4,7 +4,7 @@ namespace api\templates\chassis_locations;
 
 use common\models\Chassis_locations;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

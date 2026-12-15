@@ -6,7 +6,7 @@ use common\models\Load;
 use common\models\LoadDocuments;
 use common\models\LoadDocumentType;
 use common\models\User;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 /**
  *

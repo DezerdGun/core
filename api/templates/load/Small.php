@@ -9,7 +9,7 @@ use common\models\LoadAdditionalInfo;
 use common\models\LoadContainerInfo;
 use common\models\Location;
 use common\models\User;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

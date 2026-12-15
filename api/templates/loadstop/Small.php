@@ -3,7 +3,7 @@
 namespace api\templates\loadstop;
 
 use common\models\LoadStop;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

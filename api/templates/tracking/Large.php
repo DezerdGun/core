@@ -3,7 +3,7 @@
 namespace api\templates\tracking;
 
 use common\models\LoadTracking;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 /**
  *

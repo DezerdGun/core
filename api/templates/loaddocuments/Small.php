@@ -3,7 +3,7 @@
 namespace api\templates\loaddocuments;
 
 use common\models\LoadDocuments;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 use Yii;
 use yii\base\InvalidConfigException;
 

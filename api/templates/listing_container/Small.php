@@ -13,7 +13,7 @@ use \common\models\ListingContainer;
  *     )
  * )
  */
-class Small extends \TRS\RestResponse\templates\BaseTemplate
+class Small extends \api\templates\BaseTemplate
 {
 
     protected function prepareResult()

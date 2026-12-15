@@ -14,7 +14,7 @@ use common\models\OrdinaryBid;
  *     )
  * )
  */
-class Small extends \TRS\RestResponse\templates\BaseTemplate
+class Small extends \api\templates\BaseTemplate
 {
 
     protected function prepareResult()

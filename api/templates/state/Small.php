@@ -4,7 +4,7 @@ namespace api\templates\state;
 
 use common\models\State;
 
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

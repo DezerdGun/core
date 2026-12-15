@@ -7,7 +7,7 @@ use common\models\LoadContainerInfo;
 use common\models\Owner;
 use common\models\User;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

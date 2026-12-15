@@ -6,7 +6,7 @@ namespace api\templates\load_ordinary_description;
 
 use common\models\LoadOrdinaryDescription;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

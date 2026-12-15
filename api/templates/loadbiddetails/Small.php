@@ -4,7 +4,7 @@ namespace api\templates\loadbiddetails;
 
 use common\models\LoadBid;
 use common\models\LoadBidDetails;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 /**
 *

@@ -4,7 +4,7 @@ namespace api\templates\container_bid_log;
 
 use common\models\ContainerBidLog;
 
-class Large extends \TRS\RestResponse\templates\BaseTemplate
+class Large extends \api\templates\BaseTemplate
 {
 
     protected function prepareResult()

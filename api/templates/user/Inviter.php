@@ -4,7 +4,7 @@ namespace api\templates\user;
 
 use common\models\Broker;
 use common\models\User;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 class Inviter extends BaseTemplate
 {

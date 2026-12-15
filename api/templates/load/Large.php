@@ -5,7 +5,7 @@ namespace api\templates\load;
 
 use common\models\Load;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

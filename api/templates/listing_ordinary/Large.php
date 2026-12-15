@@ -106,7 +106,7 @@ use yii\helpers\ArrayHelper;
  *      )
  * )
  */
-class Large extends \TRS\RestResponse\templates\BaseTemplate
+class Large extends \api\templates\BaseTemplate
 {
 
     protected function prepareResult()

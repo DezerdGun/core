@@ -4,7 +4,7 @@ namespace api\templates\location;
 
 use common\models\Location;
 
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

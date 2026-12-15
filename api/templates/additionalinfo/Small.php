@@ -4,7 +4,7 @@ namespace api\templates\additionalinfo;
 
 
 use common\models\LoadAdditionalInfo;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

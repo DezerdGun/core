@@ -4,7 +4,7 @@ namespace api\templates\holds_container_info;
 
 use common\models\Holds;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 /**
  *

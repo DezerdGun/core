@@ -3,7 +3,7 @@
 namespace api\templates\address;
 
 use common\models\Address;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

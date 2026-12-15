@@ -4,7 +4,7 @@ namespace api\templates\container_return;
 
 use common\models\Container_return;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

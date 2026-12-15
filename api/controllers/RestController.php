@@ -9,7 +9,6 @@ use filsh\yii2\oauth2server\Module;
 use filsh\yii2\oauth2server\Request;
 use OAuth2\ResponseInterface;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
 use Yii;
 use yii\rest\Controller;
 use yii\web\NotFoundHttpException;

@@ -3,7 +3,7 @@
 namespace api\templates\ordinaryneed;
 
 use common\models\OrdinaryLoad;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

@@ -5,7 +5,7 @@ namespace api\templates\load_ordinary_reference_number;
 use common\models\LoadOrdinaryReferenceNumber;
 use common\models\LoadReferenceNumber;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

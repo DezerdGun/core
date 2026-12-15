@@ -3,7 +3,7 @@
 namespace api\templates\stripe_customer;
 
 use common\models\StripeCustomer;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 
 /**

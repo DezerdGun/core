@@ -3,7 +3,7 @@
 namespace api\templates\broker;
 
 use common\models\Broker;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 use Yii;
 
 /**

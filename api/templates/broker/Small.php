@@ -5,7 +5,7 @@ namespace api\templates\broker;
 use common\models\Broker;
 use common\models\User;
 use OpenApi\Annotations as OA;
-use TRS\RestResponse\templates\BaseTemplate;
+use api\templates\BaseTemplate;
 
 /**
  *
